@@ -1,4 +1,5 @@
 # app-ads.txt for EonVex games
+google.com, pub-1979418932596896, DIRECT, f08c47fec0942fa0
 kidoz.net, 16018, DIRECT, a109366414b7335e
 inventorypartnerdomain=kidoz.net
 
